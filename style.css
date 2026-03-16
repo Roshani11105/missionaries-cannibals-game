@@ -1,0 +1,72 @@
+body{
+    font-family: Arial;
+    text-align:center;
+    background: linear-gradient(to bottom,#87CEEB,#ffffff);
+    margin:0;
+    }
+    
+    h1{
+    color:#003366;
+    margin-top:20px;
+    }
+    
+    .river{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:60px;
+    padding:40px;
+    background:#4da6ff;
+    border-radius:20px;
+    position:relative;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+    
+    .side{
+    width:250px;
+    height:200px;
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+    }
+    
+    .boat{
+    font-size:60px;
+    position:absolute;
+    left:320px;
+    transition:1s;
+    }
+    
+    .controls{
+    margin-top:30px;
+    }
+    
+    button{
+    padding:12px 18px;
+    margin:6px;
+    font-size:15px;
+    border:none;
+    border-radius:8px;
+    background:#0066cc;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+    }
+    
+    button:hover{
+    background:#004c99;
+    transform:scale(1.05);
+    }
+    
+    #missionariesLeft,
+    #missionariesRight{
+    font-size:35px;
+    margin:10px;
+    }
+    
+    #cannibalsLeft,
+    #cannibalsRight{
+    font-size:35px;
+    margin:10px;
+    }

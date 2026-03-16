@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8">
+<title>Missionaries and Cannibals Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🚣 Missionaries and Cannibals River Crossing</h1>
+
+<div class="river">
+
+<div class="side">
+<h2>Left Side</h2>
+<div id="missionariesLeft"></div>
+<div id="cannibalsLeft"></div>
+</div>
+
+<div class="boat" id="boat">🚣</div>
+
+<div class="side">
+<h2>Right Side</h2>
+<div id="missionariesRight"></div>
+<div id="cannibalsRight"></div>
+</div>
+
+</div>
+
+<div class="controls">
+<button onclick="move('1M')">1 Missionary</button>
+<button onclick="move('2M')">2 Missionaries</button>
+<button onclick="move('1C')">1 Cannibal</button>
+<button onclick="move('2C')">2 Cannibals</button>
+<button onclick="move('1M1C')">1M + 1C</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
